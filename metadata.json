@@ -1,0 +1,6 @@
+{
+  "name": "Resume Analyser",
+  "description": "An AI-powered application to analyze resumes instantly for ATS compatibility, skills alignment, formatting, and grammar suggestion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
